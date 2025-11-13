@@ -1,0 +1,69 @@
+<html>
+<head>
+    <title>Menu</title>
+
+    <style>
+        nav {
+            background-color: #333;
+            font-family: Arial;
+        }
+
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+        }
+
+        nav ul li {
+            position: relative;
+        }
+
+        nav a {
+            display: block;
+            padding: 15px 20px;
+            color: white;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            background-color: #555;
+        }
+
+        nav ul ul {
+            display: none;
+            position: absolute;
+            background-color: #444;
+            top: 48px;
+            left: 0;
+        }
+
+        nav ul li:hover > ul {
+            display: block;
+        }
+
+        nav ul ul li {
+            width: 150px;
+        }
+    </style>
+
+</head>
+<body>
+
+<nav>
+    <ul>
+        <li><a href="#"><strong>Inicio</strong></a></li>
+
+        <li><a href="#"><strong>Servicios</strong></a>
+            <ul>
+                <li><a href="#">Diseño Web</a></li>
+                <li><a href="#">Marketing</a></li>
+                <li><a href="#">SEO</a></li>
+            </ul>
+        </li>
+
+        <li><a href="#"><strong>Contacto</strong></a></li>
+    </ul>
+</nav>
+</body>
+</html>
